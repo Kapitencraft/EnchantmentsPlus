@@ -2,7 +2,6 @@ package net.kapitencraft.enchantments_plus.enchantments.components.count;
 
 import com.mojang.serialization.MapCodec;
 import net.kapitencraft.enchantments_plus.data_gen.ModDamageTypes;
-import net.kapitencraft.kap_lib.core.helpers.MiscHelper;
 import net.kapitencraft.kap_lib.enchantment.abstracts.EnchantmentCountEffect;
 import net.kapitencraft.kap_lib.mob_effect.registry.ExtraMobEffects;
 import net.kapitencraft.kap_lib.particle.animation.core.ParticleAnimation;
@@ -55,7 +54,7 @@ public class Inferno implements EnchantmentCountEffect {
             }
             int extinguishDamageReduction = extinguishLevel == 0 ? 0 : 50 + extinguishLevel * 15;
             attack(attacked, attacker, damageAmount * (100 + level * 25 - extinguishDamageReduction) / 100);
-            MiscHelper.maxEffectDuration(attacked, ExtraMobEffects.STUN, 100);
+            attacked.maxEffectDuration(ExtraMobEffects.STUN, 100);
             world.getProfiler().pop();
         }
         return damageAmount;

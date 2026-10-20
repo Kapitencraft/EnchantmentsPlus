@@ -20,7 +20,7 @@ import java.util.List;
 public class MaxEnchantCommand {
 
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
-        dispatcher.register(Commands.literal("max_enchant").requires(CommandHelper::isGameMaster)
+        dispatcher.register(Commands.literal("max_enchant").requires(CommandSourceStack::isGameMaster)
                 .then(Commands.argument("target", EntityArgument.entity())
                         .executes(MaxEnchantCommand::execute)
                 )

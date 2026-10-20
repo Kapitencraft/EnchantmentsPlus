@@ -24,7 +24,7 @@ public class Aim implements EnchantmentBowEffect {
     @Override
     public void execute(int level, @Nullable LivingEntity target, CompoundTag tag, ExePhase type, MutableFloat oldDamage, AbstractArrow arrow) {
         if (!arrow.onGround() && type == ExePhase.TICK && !arrow.getDeltaMovement().equals(Vec3.ZERO)) {
-            MathHelper.getLivingAround(arrow, level * 2).stream()
+            arrow.getLivingAround(level * 2).stream()
                     .filter(living -> arrow.getOwner() != living && !living.isDeadOrDying())
                     .sorted(Comparator.comparingDouble(value -> value.distanceTo(arrow)))
                     .findAny().ifPresent(

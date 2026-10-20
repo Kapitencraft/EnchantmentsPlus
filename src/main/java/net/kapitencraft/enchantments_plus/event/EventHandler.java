@@ -207,9 +207,8 @@ public class EventHandler {
     }
 
     private static LivingEntity selectTarget(int enchLevel, LivingEntity origin, LivingEntity attacker, List<LivingEntity> previous) {
-        return MathHelper.getClosestEntity(
+        return origin.getClosestEntity(
                 LivingEntity.class,
-                origin,
                 Math.min(20, Mth.log2(enchLevel) * 2),
                 living1 -> {
                     if (living1.isDeadOrDying() || living1 == attacker || previous.contains(living1) || attacker.isAlliedTo(living1))
