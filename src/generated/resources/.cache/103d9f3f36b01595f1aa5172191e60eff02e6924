@@ -1,4 +1,4 @@
-// 1.21.1	2026-08-30T21:34:17.3638154	Registries
+// 1.21.1	2026-10-26T17:59:55.730303241	Registries
 3fc7f6e350b074892c8344083340a54faf8c1866 data/enchantments_plus/damage_type/chain_lightning.json
 86148d6f3478b9f54b7cf8cf1353a11d6912e75c data/enchantments_plus/damage_type/inferno.json
 91932c3bfa18b95799c6e90d522298d4ad16e0ac data/enchantments_plus/enchantment/aim.json
@@ -40,7 +40,8 @@ d2592f2de88bf99d4a75590dbc008783e48ae85b data/enchantments_plus/enchantment/heav
 ada3a6dc3edddafbdec7f789085ac032182f3fd2 data/enchantments_plus/enchantment/inferno.json
 0133003330b815cad56b97e0ac64b91ba33a8402 data/enchantments_plus/enchantment/insomnia.json
 db7a7d8754eebdb156e2f1b2c566e2018cecb087 data/enchantments_plus/enchantment/justice.json
-6e2c627f88ca153afb411bcdf83218b5bb58ca11 data/enchantments_plus/enchantment/kangaroo.json
+abda6ab8e88cc8a12483074a0e2d2daba23ac9b9 data/enchantments_plus/enchantment/kangaroo.json
+5384c0214f260efc1104b2c036f75b1f23c696f3 data/enchantments_plus/enchantment/light_weight.json
 f2702ba976e2264fd262c85dc05ae47585281edf data/enchantments_plus/enchantment/lightning_lord.json
 63c60550491e31be10d34c8efb4e0dcfada2b515 data/enchantments_plus/enchantment/long_legs.json
 cc269ded946d558befec50255736b2f41c682fbe data/enchantments_plus/enchantment/lumberjack.json

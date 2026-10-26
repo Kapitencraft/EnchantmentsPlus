@@ -26,3 +26,4 @@ forge*changelog.txt
 /logs/
 /run-data/
 /gradle/
+/src/generated/resources/.cache/

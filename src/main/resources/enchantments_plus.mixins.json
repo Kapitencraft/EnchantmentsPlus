@@ -20,6 +20,7 @@
     "SheepMixin"
   ],
   "client": [
-    "LightTextureMixin"
+    "LightTextureMixin",
+    "client.LocalPlayerMixin"
   ]
 }

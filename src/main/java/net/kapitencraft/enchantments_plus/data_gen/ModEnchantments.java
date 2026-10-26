@@ -82,6 +82,7 @@ public interface ModEnchantments {
     //endregion
     //region shield
     ResourceKey<Enchantment> FORTRESS = key("fortress");
+    ResourceKey<Enchantment> LIGHT_WEIGHT = key("light_weight");
     ResourceKey<Enchantment> THORNY = key("thorny");
     //endregion
     //region tool
@@ -224,7 +225,7 @@ public interface ModEnchantments {
                         EquipmentSlotGroup.FEET
                 )
         ).withEffect(EnchantmentEffectComponents.ATTRIBUTES,
-                new EnchantmentAttributeEffect(EnchantmentsPlusMod.res("kangaroo_enchantment"), ExtraAttributes.DOUBLE_JUMP, LevelBasedValue.perLevel(1), AttributeModifier.Operation.ADD_VALUE)
+                new EnchantmentAttributeEffect(EnchantmentsPlusMod.res("kangaroo_enchantment"), ExtraAttributes.MULTI_JUMP, LevelBasedValue.perLevel(1), AttributeModifier.Operation.ADD_VALUE)
         ));
         register(context, ENDER_FRIEND, Enchantment.enchantment(
                 Enchantment.definition(
@@ -470,6 +471,17 @@ public interface ModEnchantments {
                         )
                 )
         );
+        register(context, LIGHT_WEIGHT, Enchantment.enchantment(
+                Enchantment.definition(
+                        items.getOrThrow(ModTags.Items.SHIELD_ENCHANTABLE),
+                        1,
+                        5,
+                        Enchantment.dynamicCost(4, 5),
+                        Enchantment.dynamicCost(6, 9),
+                        2,
+                        EquipmentSlotGroup.HAND
+                )
+        ));
         register(context, THORNY, Enchantment.enchantment(
                 Enchantment.definition(
                         items.getOrThrow(ModTags.Items.SHIELD_ENCHANTABLE),
