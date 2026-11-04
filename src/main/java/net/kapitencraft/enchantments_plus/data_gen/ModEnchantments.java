@@ -111,6 +111,7 @@ public interface ModEnchantments {
     ResourceKey<Enchantment> JUSTICE = key("justice");
     ResourceKey<Enchantment> LIGHTNING_LORD = key("lightning_lord");
     ResourceKey<Enchantment> NECROTIC_TOUCH = key("necrotic_touch");
+    ResourceKey<Enchantment> NIMBLENESS = key("nimbleness");
     ResourceKey<Enchantment> POISONOUS_BLADE = key("poisonous_blade");
     ResourceKey<Enchantment> PROSECUTE = key("prosecute");
     ResourceKey<Enchantment> STARVATION = key("starvation");
@@ -706,6 +707,15 @@ public interface ModEnchantments {
                 )
         ).withEffect(EnchantmentEffectComponents.ATTRIBUTES, new EnchantmentAttributeEffect(
                 EnchantmentsPlusMod.res("necrotic_touch_enchantment"), ExtraAttributes.LIFE_STEAL, LevelBasedValue.perLevel(1), AttributeModifier.Operation.ADD_VALUE
+        )));
+        register(context, NIMBLENESS, EnchantmentHelperExtras.ultimate(enchantments, Enchantment.definition(
+                weaponEnchantable,
+                1,
+                1,
+                Enchantment.constantCost(20),
+                Enchantment.constantCost(30),
+                5,
+                EquipmentSlotGroup.MAINHAND
         )));
         register(context, POISONOUS_BLADE, Enchantment.enchantment(
                 Enchantment.definition(

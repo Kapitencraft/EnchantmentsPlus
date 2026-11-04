@@ -1,6 +1,6 @@
 package net.kapitencraft.enchantments_plus.util;
 
-import net.kapitencraft.kap_lib.core.config.ServerModConfig;
+import net.kapitencraft.kap_lib.core.config.CoreModuleServerConfig;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -73,7 +73,7 @@ public class VeinMinerHolder {
     }
 
     public static void tickAll() {
-        for (int i = 0; i < ServerModConfig.getMaxBrokenBlocks(); i++) {
+        for (int i = 0; i < CoreModuleServerConfig.getMaxBrokenBlocks(); i++) {
             ticking = true;
             ALL.removeIf(VeinMinerHolder::tick);
             ticking = false;

@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-26T17:59:55.730303241	Registries
+// 1.21.1	2026-11-04T23:10:00.818569488	Registries
 3fc7f6e350b074892c8344083340a54faf8c1866 data/enchantments_plus/damage_type/chain_lightning.json
 86148d6f3478b9f54b7cf8cf1353a11d6912e75c data/enchantments_plus/damage_type/inferno.json
 91932c3bfa18b95799c6e90d522298d4ad16e0ac data/enchantments_plus/enchantment/aim.json
@@ -49,6 +49,7 @@ cc269ded946d558befec50255736b2f41c682fbe data/enchantments_plus/enchantment/lumb
 80b6d209609a242fd97eb2963375937c02f47424 data/enchantments_plus/enchantment/magmatic.json
 b6be8b95d0bc5d9c684f060096777a8ec351692a data/enchantments_plus/enchantment/momentum_shift.json
 7b4edae4f2cb96eff82a49662635a2ff51f38d6d data/enchantments_plus/enchantment/necrotic_touch.json
+811e87e3c93db5803761bc801b817c01f56873ae data/enchantments_plus/enchantment/nimbleness.json
 793e84f8244118275aa8b6d4354ad3f8e7a6e753 data/enchantments_plus/enchantment/overload.json
 e33d2fc746dfe87687ca127b8502ac87638ab1db data/enchantments_plus/enchantment/poisonous_blade.json
 a8068f04d4e4c858bec9d788c24c2837fc024589 data/enchantments_plus/enchantment/precision.json

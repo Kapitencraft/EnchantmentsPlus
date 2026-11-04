@@ -21,6 +21,7 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.AbstractArrow;
 import net.minecraft.world.item.ItemStack;
@@ -280,7 +281,15 @@ public class EventHandler {
     public static void onLivingShieldBlock(LivingShieldBlockEvent event) {
         LivingEntity entity = event.getEntity();
         ItemStack item = entity.getUseItem();
-        if (item.canPerformAction(ItemAbilities.SHIELD_BLOCK)) {
+        if (event.getDamageSource().getDirectEntity() instanceof LivingEntity l &&
+                l.getMainHandItem().getEnchantmentLevel(
+                        l.level().registryAccess().holderOrThrow(ModEnchantments.NIMBLENESS)
+                ) > 0 //check enchantment level
+                && l.getAttributeValue(Attributes.MOVEMENT_SPEED) >= l.getAttributeBaseValue(Attributes.MOVEMENT_SPEED) * 1.4 //check entity is at least 40% faster than normal
+                && !l.isPassenger()
+        ) {
+            event.setBlocked(false);
+        } else if (event.getOriginalBlock() && item.canPerformAction(ItemAbilities.SHIELD_BLOCK)) {
             EnchantmentHelperExtras.getEnchantmentLevelAndDo(
                     entity.level().registryAccess(),
                     item,
@@ -289,11 +298,11 @@ public class EventHandler {
                         boolean fortress = isDamageSourceBlockedFortress(entity, event.getDamageSource());
                         if (fortress) {
                             event.setBlocked(true);
-
                         }
                     }
             );
         }
+
     }
 
     /**
