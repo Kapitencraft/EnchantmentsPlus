@@ -1,5 +1,13 @@
 {
-  "modrinth_id": "qXXsseLn",
+  "modrinthId": "qXXsseLn",
+  "curseforgeId": "1199660",
+  "dcWebhook": {
+    "curseforgeEmoji": "<:curseforge:1577082149503508622>",
+    "modrinthEmoji": "<:modrinth:1577082097649197298>",
+    "loaderEmoji": "<:neoforge:1577082019425550346>",
+    "color": 8454348,
+    "pingRoleId": "1577354568650596382"
+  },
   "author": {
     "name": "Kapitencraft",
     "email": "kapitencraft@gmail.com"
@@ -14,13 +22,14 @@
   "loader_version": "${neo_version}",
   "dependencies": [
     {
-      "version_name": "v${kap_lib_version}-mc${minecraft_version}",
-      "modrinth_id": "IrKTRsiH",
+      "versionName": "v${kap_lib_version}-mc${minecraft_version}",
+      "modrinthId": "IrKTRsiH",
+      "curseforgeId": "1068347",
       "type": "embedded"
     }
   ],
   "changelog": {
-    "format": "md",
+    "format": "markdown",
     "style": "none"
   }
 }
