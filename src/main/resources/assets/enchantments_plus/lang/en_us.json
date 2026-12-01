@@ -32,6 +32,8 @@
   "enchantment.enchantments_plus.compacting.desc": "Compacts dropped items into their ingot or block forms.",
   "enchantment.enchantments_plus.critical": "Critical",
   "enchantment.enchantments_plus.critical.desc": "Grants a bonus to the Crit Damage attribute, which increases damage dealt by critical strikes.",
+  "enchantment.enchantments_plus.cubism": "Cubism",
+  "enchantment.enchantments_plus.cubism.desc": "Increases damage dealt against cubic / slime mobs",
   "enchantment.enchantments_plus.delicate": "Delicate",
   "enchantment.enchantments_plus.delicate.desc": "Disallows breaking non-mature crops.",
   "enchantment.enchantments_plus.divine_gift": "Divine Gift",
