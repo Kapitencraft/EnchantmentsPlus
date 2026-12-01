@@ -1,8 +1,0 @@
-// 1.21.1	2025-09-19T22:34:39.1846518	Global Loot Modifiers : enchantments_plus
-b1719fb30dcab7c4691cf2b373f1bfad3379ffe3 data/enchantments_plus/loot_modifiers/chromatic.json
-f4bf1c31f0fb7f1d6d3ca7a4a4562038a19aca01 data/enchantments_plus/loot_modifiers/compact.json
-0d745b2ba3e6ef1b3be8cca74666f2029d3d7f56 data/enchantments_plus/loot_modifiers/replenish.json
-17583ef9882973b93813c5159b78612271c8767a data/enchantments_plus/loot_modifiers/scavenger_drops.json
-26ba8d085ef54f14f4436a728d307e8e55f4f221 data/enchantments_plus/loot_modifiers/smelt.json
-25ea817c487d5c04a038a65bde7332103b29d6b1 data/enchantments_plus/loot_modifiers/telekinesis.json
-2355c24008c41a582b75eca2e8d7397aeb4519e0 data/neoforge/loot_modifiers/global_loot_modifiers.json

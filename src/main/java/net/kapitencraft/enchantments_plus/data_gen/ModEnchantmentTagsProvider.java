@@ -270,7 +270,8 @@ public class ModEnchantmentTagsProvider extends EnchantmentTagsProvider {
                 ModEnchantments.CHAIN_LIGHTNING,
                 ModEnchantments.WIND_BLESSING,
                 ModEnchantments.COMBAT_KNOWLEDGE,
-                ModEnchantments.FATAL_TEMPO
+                ModEnchantments.FATAL_TEMPO,
+                ModEnchantments.NIMBLENESS
         );
         tag(EnchantmentTags.CURSE).add(
                 ModEnchantments.INSOMNIA,

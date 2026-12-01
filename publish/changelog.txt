@@ -1,3 +1,4 @@
 fixed Magic Protection and True Protection not being exclusive with Protection, Fire Protection, Blast Protection and Projectile Protection
 added Cubism and fixed Justice and Ender Slayer not being exclusive with damage enchantments such as sharpness or smite
 fixed possible bug with fortress causing a crash when another mod would call shield block event without active shield
+added nimbleness enchantment which makes attacks ignore shields when being at least 40% quicker than usual (swiftness 2)
