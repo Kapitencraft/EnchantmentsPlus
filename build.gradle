@@ -162,32 +162,33 @@ dependencies {
     implementation "io.github.kapitencraft:kap_lib-publish:v${kap_lib_version}-mc${minecraft_version}"
 }
 
+tasks.register('ProjectPublish') {
+    dependsOn(':build', ':gitUpdate', ':autoPublish')
+}
+
 tasks.register('autoPublish', JavaExec) {
+    mustRunAfter('gitUpdate')
+
     mainClass = 'net.kapitencraft.kap_lib.publish.AutoPublisher'
-    group = 'publishing'
 
     classpath = sourceSets.main.runtimeClasspath
+
+    systemProperty("dcWebhook", getProperty("dcWebhook"))
     systemProperty('modrinthAuth', getProperty('modrinthAuth'))
     systemProperty('curseforgeAuth', getProperty('curseforgeAuth'))
 }
 
-tasks.register('gitUpdate', Task) {
-    def publishConfig = file('run/PublishCache.txt')
+def gitAdd = tasks.register('gitAdd', Exec) {
+    mustRunAfter('build')
+    commandLine 'git', 'add', '.'
+}
 
-    if (publishConfig.exists()) {
-        if (mod_version == publishConfig.text) throw new IllegalStateException("Version ID already published")
-    }
+tasks.register('gitUpdate', Exec) {
+    dependsOn(gitAdd)
+    mustRunAfter('gitAdd')
 
-    doLast {
-        exec {
-            commandLine 'git', 'add', '.'
-        }
-
-        exec {
-            commandLine 'git', 'commit', '-m', 'update ' + mod_version
-            ignoreExitValue = true //ensure it doesn't crash when there's nothing to commit
-        }
-    }
+    commandLine 'git', 'commit', '-m', "update ${mod_version}".toString()
+    ignoreExitValue = true
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
